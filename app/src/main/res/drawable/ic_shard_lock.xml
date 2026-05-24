@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Lock body -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M32,20L32,16C32,11.582 28.418,8 24,8C19.582,8 16,11.582 16,16L16,20L12,20C10.895,20 10,20.895 10,22L10,38C10,39.105 10.895,40 12,40L36,40C37.105,40 38,39.105 38,38L38,22C38,20.895 37.105,20 36,20L32,20ZM19.5,20L19.5,16C19.5,13.515 21.515,11.5 24,11.5C26.485,11.5 28.5,13.515 28.5,16L28.5,20L19.5,20Z" />
+
+    <!-- Shard / broken-key overlay (three diverging lines suggesting a split) -->
+    <path
+        android:fillColor="#0A0B1A"
+        android:strokeColor="#0A0B1A"
+        android:strokeWidth="0.5"
+        android:pathData="M21,27L24,24L27,27L25,29L27,33L24,31L21,33L23,29Z" />
+
+    <!-- Shard accent lines -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M24,24L21,27" />
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M24,24L27,27" />
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M21,27L23,29L21,33" />
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M27,27L25,29L27,33" />
+</vector>

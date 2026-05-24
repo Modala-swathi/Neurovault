@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Button Shadows (y+2 offset) -->
+    <path android:fillColor="#33000000" android:pathData="M 34,32 L 48,32 A 4,4 0 0,1 52,36 L 52,50 A 4,4 0 0,1 48,54 L 34,54 A 4,4 0 0,1 30,50 L 30,36 A 4,4 0 0,1 34,32 Z" />
+    <path android:fillColor="#33000000" android:pathData="M 60,32 L 74,32 A 4,4 0 0,1 78,36 L 78,50 A 4,4 0 0,1 74,54 L 60,54 A 4,4 0 0,1 56,50 L 56,36 A 4,4 0 0,1 60,32 Z" />
+    <path android:fillColor="#33000000" android:pathData="M 34,58 L 48,58 A 4,4 0 0,1 52,62 L 52,76 A 4,4 0 0,1 48,80 L 34,80 A 4,4 0 0,1 30,76 L 30,62 A 4,4 0 0,1 34,58 Z" />
+    <path android:fillColor="#33000000" android:pathData="M 60,58 L 74,58 A 4,4 0 0,1 78,62 L 78,76 A 4,4 0 0,1 74,80 L 60,80 A 4,4 0 0,1 56,76 L 56,62 A 4,4 0 0,1 60,58 Z" />
+
+    <!-- Top-Left Red Button (+) -->
+    <path android:fillColor="#F04D4A" android:pathData="M 34,30 L 48,30 A 4,4 0 0,1 52,34 L 52,48 A 4,4 0 0,1 48,52 L 34,52 A 4,4 0 0,1 30,48 L 30,34 A 4,4 0 0,1 34,30 Z" />
+    
+    <!-- Top-Right Orange Button (-) -->
+    <path android:fillColor="#F9A425" android:pathData="M 60,30 L 74,30 A 4,4 0 0,1 78,34 L 78,48 A 4,4 0 0,1 74,52 L 60,52 A 4,4 0 0,1 56,48 L 56,34 A 4,4 0 0,1 60,30 Z" />
+    
+    <!-- Bottom-Left Orange Button (x) -->
+    <path android:fillColor="#F9A425" android:pathData="M 34,56 L 48,56 A 4,4 0 0,1 52,60 L 52,74 A 4,4 0 0,1 48,78 L 34,78 A 4,4 0 0,1 30,74 L 30,60 A 4,4 0 0,1 34,56 Z" />
+    
+    <!-- Bottom-Right Green Button (=) -->
+    <path android:fillColor="#50C15A" android:pathData="M 60,56 L 74,56 A 4,4 0 0,1 78,60 L 78,74 A 4,4 0 0,1 74,78 L 60,78 A 4,4 0 0,1 56,74 L 56,60 A 4,4 0 0,1 60,56 Z" />
+
+    <!-- Plus Icon -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M 33,41 L 49,41 M 41,33 L 41,49" />
+
+    <!-- Minus Icon -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M 59,41 L 75,41" />
+
+    <!-- Multiply Icon -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M 35,61 L 47,73 M 35,73 L 47,61" />
+
+    <!-- Equals Icon -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M 59,64 L 75,64 M 59,70 L 75,70" />
+
+</vector>

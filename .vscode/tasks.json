@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Assemble Debug APK",
+      "type": "shell",
+      "command": ".\\gradlew",
+      "args": ["assembleDebug"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Install Debug APK (adb)",
+      "type": "shell",
+      "command": "C:\\Users\\durga\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe",
+      "args": [
+        "install",
+        "-r",
+        "-d",
+        "app\\build\\outputs\\apk\\debug\\app-debug.apk"
+      ],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Build + Install Debug (fast)",
+      "type": "shell",
+      "command": "cmd",
+      "args": [
+        "/c",
+        ".\\gradlew assembleDebug && \"C:\\Users\\durga\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe\" install -r -d app\\build\\outputs\\apk\\debug\\app-debug.apk"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

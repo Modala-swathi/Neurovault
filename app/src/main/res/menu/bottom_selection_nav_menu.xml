@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_sel_share"
+        android:icon="@android:drawable/ic_menu_share"
+        android:title="Share" />
+
+    <item
+        android:id="@+id/nav_sel_tag"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="Tags" />
+
+    <item
+        android:id="@+id/nav_sel_rename"
+        android:icon="@android:drawable/ic_menu_set_as"
+        android:title="Rename" />
+
+    <item
+        android:id="@+id/nav_sel_delete"
+        android:icon="@android:drawable/ic_menu_delete"
+        android:title="Delete" />
+
+    <item
+        android:id="@+id/nav_sel_cancel"
+        android:icon="@android:drawable/ic_menu_close_clear_cancel"
+        android:title="Cancel" />
+
+
+</menu>

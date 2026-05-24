@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:padding="20dp">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=" Extract Hidden Media"
+        android:textColor="#BB86FC"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:visibility="gone"
+        android:progressTint="#BB86FC" />
+
+    <!-- Scanner Overlay -->
+    <LinearLayout
+        android:id="@+id/scannerOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:background="@android:color/white"
+        android:gravity="center"
+        android:visibility="gone">
+
+        <!-- Scanning Animation Container -->
+        <RelativeLayout
+            android:layout_width="300dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="30dp">
+
+            <!-- Scanning Lines -->
+            <View
+                android:id="@+id/scannerLine1"
+                android:layout_width="260dp"
+                android:layout_height="2dp"
+                android:layout_centerVertical="true"
+                android:background="#00FF00"
+                android:alpha="0.8" />
+
+            <View
+                android:id="@+id/scannerLine2"
+                android:layout_width="260dp"
+                android:layout_height="2dp"
+                android:layout_centerVertical="true"
+                android:background="#00FF00"
+                android:alpha="0.6"
+                android:layout_marginTop="4dp" />
+
+            <View
+                android:id="@+id/scannerLine3"
+                android:layout_width="260dp"
+                android:layout_height="2dp"
+                android:layout_centerVertical="true"
+                android:background="#00FF00"
+                android:alpha="0.4"
+                android:layout_marginTop="8dp" />
+
+            <!-- Scanning Text -->
+            <TextView
+                android:id="@+id/scannerText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/scannerLine3"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="20dp"
+                android:text="SCANNING..."
+                android:textColor="#00FF00"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+        </RelativeLayout>
+
+        <!-- Progress Bar -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="250dp"
+            android:layout_height="8dp"
+            android:progressTint="#00FF00"
+            android:progressBackgroundTint="#333333" />
+
+    </LinearLayout>
+
+    <!-- Main Content Area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/scannerOverlay"
+        android:orientation="vertical"
+        android:layout_marginTop="20dp">
+
+        <!-- Image Selection Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/btnSelectImage"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text=" Select Image with Hidden Data"
+                android:backgroundTint="#1F1F1F"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/fileNameText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No image selected"
+                android:textColor="#03DAC5"
+                android:textSize="14sp"
+                android:layout_marginBottom="10dp" />
+
+        </LinearLayout>
+
+        <!-- Selected Image Display -->
+        <ImageView
+            android:id="@+id/selectedImage"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginBottom="20dp"
+            android:scaleType="fitCenter"
+            android:background="@android:color/white"
+            android:contentDescription="Selected image for extraction" />
+
+        <!-- Extraction Controls -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnExtract"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text=" Extract Hidden Data"
+                android:backgroundTint="#BB86FC"
+                android:textColor="#000000"
+                android:enabled="false"
+                android:layout_marginEnd="10dp" />
+
+            <Button
+                android:id="@+id/btnOpenExtracted"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text=" Open Extracted File"
+                android:backgroundTint="#03DAC5"
+                android:textColor="#FFFFFF"
+                android:enabled="false"
+                android:layout_marginStart="10dp" />
+
+        </LinearLayout>
+
+        <!-- Status Text -->
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select an image to extract hidden data"
+            android:textColor="#03DAC5"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+
+    <!-- Media Playback Section -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_below="@id/selectedImage"
+        android:layout_marginBottom="20dp">
+
+        <VideoView
+            android:id="@+id/videoView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            android:layout_centerInParent="true" />
+
+        <!-- Media Controls -->
+        <LinearLayout
+            android:id="@+id/playerControls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:orientation="horizontal"
+            android:background="#80000000"
+            android:padding="10dp"
+            android:visibility="gone">
+
+            <ImageButton
+                android:id="@+id/btnBackward"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@android:drawable/ic_media_rew"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:tint="#FFFFFF"
+                android:layout_marginEnd="10dp" />
+
+            <ImageButton
+                android:id="@+id/btnPlayPause"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@android:drawable/ic_media_play"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:tint="#BB86FC"
+                android:layout_marginEnd="10dp" />
+
+            <ImageButton
+                android:id="@+id/btnForward"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@android:drawable/ic_media_ff"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:tint="#FFFFFF" />
+
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/seekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_toStartOf="@id/btnBackward"
+            android:layout_toEndOf="@id/btnForward"
+            android:layout_marginBottom="10dp"
+            android:visibility="gone"
+            android:progressTint="#BB86FC" />
+
+    </RelativeLayout>
+
+    <!-- Back Button -->
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:text="← Back to Vault"
+        android:backgroundTint="#1F1F1F"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="20dp" />
+
+</RelativeLayout>

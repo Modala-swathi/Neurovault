@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_vault_gradient">
+
+    <!-- AppBar -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_vault_gradient"
+        android:stateListAnimator="@null"
+        app:elevation="0dp">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbarRegenShard"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@drawable/bg_vault_gradient"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Scrollable content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:paddingBottom="32dp">
+
+            <!-- Title block -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Help a Friend"
+                android:textColor="@color/vault_text_primary"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Use any 2 shards to regenerate a lost Shard 3 via Lagrange interpolation."
+                android:textColor="@color/vault_text_muted"
+                android:textSize="13sp" />
+
+            <!-- ── STEP 1: Your Local Shard ─────────────────────────── -->
+            <LinearLayout
+                android:id="@+id/cardLocalShard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_stat_card"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Header row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Step 1 — Import Shard A"
+                        android:textColor="@color/vault_text_primary"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <!-- Status badge -->
+                    <TextView
+                        android:id="@+id/tvLocalShardStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_badge"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="4dp"
+                        android:text="Scanning…"
+                        android:textColor="@color/vault_text_muted"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Import the first shard ZIP file."
+                    android:textColor="@color/vault_text_muted"
+                    android:textSize="12sp" />
+
+                <!-- Import button -->
+                <Button
+                    android:id="@+id/btnImportLocalShard"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_chip"
+                    app:backgroundTint="@null"
+                    android:text="📂  Import First ZIP"
+                    android:textColor="@color/vault_accent"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- Detail row (shows index + session) -->
+                <TextView
+                    android:id="@+id/tvLocalShardDetail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="#1A00E5FF"
+                    android:padding="10dp"
+                    android:fontFamily="monospace"
+                    android:textColor="#00E5FF"
+                    android:textSize="11sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- ── STEP 2: Friend's Shard ──────────────────────────── -->
+            <LinearLayout
+                android:id="@+id/cardFriendShard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_stat_card"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Step 2 — Import Shard B"
+                        android:textColor="@color/vault_text_primary"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvFriendShardStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_badge"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="4dp"
+                        android:text="Pending"
+                        android:textColor="@color/vault_text_muted"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Import the second shard ZIP file."
+                    android:textColor="@color/vault_text_muted"
+                    android:textSize="12sp" />
+
+                <!-- Import button -->
+                <Button
+                    android:id="@+id/btnImportFriendShard"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_chip"
+                    app:backgroundTint="@null"
+                    android:text="📂  Import Second ZIP"
+                    android:textColor="@color/vault_accent"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- Detail row -->
+                <TextView
+                    android:id="@+id/tvFriendShardDetail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="#1A00E5FF"
+                    android:padding="10dp"
+                    android:fontFamily="monospace"
+                    android:textColor="#00E5FF"
+                    android:textSize="11sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- ── MATH INFO ────────────────────────────────────────── -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_stat_card"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="How it works"
+                    android:textColor="@color/vault_text_primary"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="The app runs Lagrange Interpolation (mod 257) over Shard 1 and Shard 2 to evaluate the secret polynomial at x = 3 — recovering the exact bytes of Shard 3 without ever revealing the AES key."
+                    android:textColor="@color/vault_text_muted"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="#1A00E5FF"
+                    android:padding="10dp"
+                    android:fontFamily="monospace"
+                    android:text="f(3) = y₁·[(3-x₂)/(x₁-x₂)] + y₂·[(3-x₁)/(x₂-x₁)]  mod 257"
+                    android:textColor="#00E5FF"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <!-- ── ACTION BUTTON ───────────────────────────────────── -->
+            <Button
+                android:id="@+id/btnRegenerateShard"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="#00E5FF"
+                android:enabled="false"
+                android:text="🔄  Regenerate Shard 3"
+                android:textColor="#0B0C18"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:alpha="0.4" />
+
+            <!-- Status / Progress -->
+            <TextView
+                android:id="@+id/tvRegenStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:textColor="@color/vault_text_muted"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

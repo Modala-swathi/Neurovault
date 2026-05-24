@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_activity"
+        android:title="Your Activity"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_secret_links"
+        android:title="Secret Links"
+        android:icon="@android:drawable/ic_menu_share"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_card_scanner"
+        android:title="Card / ID Scanner"
+        android:icon="@android:drawable/ic_menu_camera"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_encrypted_diary"
+        android:title="Encrypted Diary"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_voice_memo"
+        android:title="Voice Memo"
+        android:icon="@android:drawable/ic_menu_call"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_secret_contacts"
+        android:title="Secret Contacts"
+        android:icon="@android:drawable/ic_menu_call"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_get_aes_key"
+        android:title="Get AES key"
+        android:icon="@android:drawable/ic_menu_info_details"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_extract_from_image"
+        android:title="🔍 Extract from Image"
+        android:icon="@android:drawable/ic_menu_search"
+        app:showAsAction="ifRoom" />
+
+</menu>

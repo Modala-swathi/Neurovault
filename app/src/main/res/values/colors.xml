@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="vault_purple">#00E5FF</color>
+    <color name="vault_purple_dark">#00B8D4</color>
+    <color name="vault_background">#F5F3FA</color>
+    <color name="vault_text_black">#000000</color>
+    <color name="vault_bg_start">#121325</color>
+    <color name="vault_bg_end">#0B0C18</color>
+    <color name="vault_card">#1A1B2C</color>
+    <color name="vault_card_alt">#202238</color>
+    <color name="vault_accent">#00E5FF</color>
+    <color name="vault_text_primary">#EDEBFF</color>
+    <color name="vault_text_muted">#9A97B8</color>
+    <color name="vault_outline">#2C2E45</color>
+    <!-- Activity Card Background -->
+    <color name="card_background">#1A1F3A</color>
+
+    <!-- Subtle Border Around Cards -->
+    <color name="card_stroke">#2E355C</color>
+    <color name="audit_text">#222222</color>
+    <color name="audit_bg">#FFFFFF</color>
+</resources>

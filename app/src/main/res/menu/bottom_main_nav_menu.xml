@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_files"
+        android:icon="@drawable/ic_nav_files"
+        android:title="Files" />
+
+    <item
+        android:id="@+id/nav_trust_share"
+        android:icon="@drawable/ic_nav_trust"
+        android:title="Trust Share" />
+
+    <item
+        android:id="@+id/nav_share_shards"
+        android:icon="@drawable/ic_nav_shards"
+        android:title="Shards" />
+
+    <item
+        android:id="@+id/nav_secrets"
+        android:icon="@drawable/ic_nav_secrets"
+        android:title="Secrets" />
+
+    <item
+        android:id="@+id/nav_more"
+        android:icon="@drawable/ic_nav_settings"
+        android:title="Settings" />
+
+
+</menu>

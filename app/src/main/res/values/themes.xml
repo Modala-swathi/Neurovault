@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.StegoVaultMP" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/vault_purple</item>
+        <item name="colorPrimaryVariant">@color/vault_purple_dark</item>
+        <item name="colorSecondary">@color/vault_purple</item>
+        <item name="android:statusBarColor">@color/vault_bg_start</item>
+        <item name="android:navigationBarColor">@color/vault_bg_start</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.StegoVaultMP" parent="Base.Theme.StegoVaultMP">
+        <item name="toolbarStyle">@style/Widget.StegoVault.Toolbar</item>
+    </style>
+
+    <style name="Widget.StegoVault.Toolbar" parent="Widget.AppCompat.Toolbar">
+        <item name="titleTextColor">@color/vault_accent</item>
+        <item name="titleTextAppearance">@style/TextAppearance.StegoVault.ToolbarTitle</item>
+    </style>
+
+    <style name="TextAppearance.StegoVault.ToolbarTitle" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

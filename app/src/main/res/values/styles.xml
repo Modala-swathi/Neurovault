@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base button -->
+    <style name="BtnBase">
+        <!-- Grid sizing -->
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_columnWeight">1</item>
+
+        <!-- Remove pill effect -->
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+
+        <!-- Remove Material padding/insets -->
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+
+        <!-- FORCE square corners -->
+        <item name="cornerRadius">10dp</item>
+
+        <!-- Text -->
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@android:color/white</item>
+
+        <!-- Spacing -->
+        <item name="android:layout_margin">4dp</item>
+
+        <!-- Color -->
+        <item name="android:backgroundTint">#3A3A3A</item>
+    </style>
+
+
+
+
+
+    <style name="BtnDark" parent="BtnBase">
+        <item name="android:backgroundTint">#333333</item>
+    </style>
+
+    <style name="BtnOp" parent="BtnBase">
+        <item name="android:backgroundTint">#FF9800</item>
+    </style>
+
+    <style name="BtnClear" parent="BtnBase">
+        <item name="android:backgroundTint">#E53935</item>
+    </style>
+
+    <style name="BtnEquals" parent="BtnBase">
+        <item name="android:backgroundTint">#4CAF50</item>
+    </style>
+
+    <style name="VaultPopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:itemTextAppearance">@style/VaultPopupMenuText</item>
+    </style>
+
+    <style name="VaultPopupMenuText" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+
+</resources>
+
